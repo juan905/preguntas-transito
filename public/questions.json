@@ -1,0 +1,422 @@
+[
+  {
+    "id": "q01",
+    "enunciado": "Según el artículo 76 del CNT, ¿qué indica una señal de tránsito con un círculo rojo y una barra diagonal blanca sobre un fondo azul?",
+    "opciones": {
+      "A": "Prohibición de estacionar",
+      "B": "Prohibición de adelantar",
+      "C": "Prohibición de circular en el sentido indicado",
+      "D": "Fin de todas las prohibiciones"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "Esa no es correcta. Las señales con círculo rojo y barra diagonal sobre fondo azul indican prohibiciones de circulación.",
+    "argumentoLegal": "Artículo 76 del CNT: Las señales de tránsito con círculo rojo y barra diagonal indican prohibiciones específicas de circulación.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q01.webp"
+  },
+  {
+    "id": "q02",
+    "enunciado": "De acuerdo con el artículo 104 del CNT, ¿cuál es la velocidad máxima permitida en zonas escolares?",
+    "opciones": {
+      "A": "20 km/h",
+      "B": "30 km/h",
+      "C": "40 km/h",
+      "D": "50 km/h"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Incorrecto. En zonas escolares la velocidad máxima es de 30 km/h para proteger a los peatones.",
+    "argumentoLegal": "Artículo 104 del CNT: En zonas escolares la velocidad máxima permitida es de treinta (30) kilómetros por hora.",
+    "categoria": "velocidades_permitidas",
+    "imagenUrl": "/images/q02.webp"
+  },
+  {
+    "id": "q03",
+    "enunciado": "Según el artículo 108 del CNT, ¿cuál es la velocidad máxima para motocicletas en vías urbanas?",
+    "opciones": {
+      "A": "50 km/h",
+      "B": "60 km/h",
+      "C": "70 km/h",
+      "D": "80 km/h"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. Las motocicletas tienen un límite de velocidad menor en zonas urbanas.",
+    "argumentoLegal": "Artículo 108 del CNT: Las motocicletas no podrán exceder los sesenta (60) kilómetros por hora en vías urbanas.",
+    "categoria": "velocidades_permitidas",
+    "imagenUrl": "/images/q03.webp"
+  },
+  {
+    "id": "q04",
+    "enunciado": "De acuerdo con el artículo 110 del CNT, ¿qué sanción aplica a un peatón que cruza una vía por lugar no autorizado?",
+    "opciones": {
+      "A": "Multa de 1 SMLDV",
+      "B": "Multa de 2 SMLDV",
+      "C": "Multa de 4 SMLDV",
+      "D": "Amonestación verbal"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "Respuesta incorrecta. La sanción para peatones que cruzan por lugar no autorizado es menor.",
+    "argumentoLegal": "Artículo 110 del CNT: El peatón que cruce la vía por lugar no autorizado será sancionado con multa de un (1) salario mínimo diario legal vigente.",
+    "categoria": "infracciones_peatonales",
+    "imagenUrl": "/images/q04.webp"
+  },
+  {
+    "id": "q05",
+    "enunciado": "Según el artículo 111 del CNT, ¿cuál es la sanción por conducir en estado de embriaguez con grado 1?",
+    "opciones": {
+      "A": "Multa de 10 SMLDV y suspensión de la licencia",
+      "B": "Multa de 5 SMLDV y suspensión de la licencia",
+      "C": "Multa de 15 SMLDV y suspensión de la licencia",
+      "D": "Multa de 20 SMLDV y suspensión de la licencia"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "No es correcta. La sanción por embriaguez grado 1 tiene un valor específico en SMLDV.",
+    "argumentoLegal": "Artículo 111 del CNT: Conducir en estado de embriaguez grado 1 se sanciona con multa de diez (10) SMLDV y suspensión de la licencia de conducción.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q05.webp"
+  },
+  {
+    "id": "q06",
+    "enunciado": "De acuerdo con el artículo 76 del CNT, ¿qué forma tienen las señales de reglamentación?",
+    "opciones": {
+      "A": "Triangular",
+      "B": "Circular",
+      "C": "Rectangular",
+      "D": "Cuadrada"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Incorrecto. Las señales de reglamentación tienen una forma específica según el CNT.",
+    "argumentoLegal": "Artículo 76 del CNT: Las señales de reglamentación son de forma circular con borde rojo y fondo blanco o azul.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q06.webp"
+  },
+  {
+    "id": "q07",
+    "enunciado": "Según el artículo 105 del CNT, ¿cuál es la velocidad máxima en vías urbanas para vehículos de transporte público?",
+    "opciones": {
+      "A": "50 km/h",
+      "B": "60 km/h",
+      "C": "70 km/h",
+      "D": "80 km/h"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. El transporte público tiene un límite de velocidad específico en zonas urbanas.",
+    "argumentoLegal": "Artículo 105 del CNT: Los vehículos de transporte público no podrán exceder los sesenta (60) kilómetros por hora en vías urbanas.",
+    "categoria": "velocidades_permitidas",
+    "imagenUrl": "/images/q07.webp"
+  },
+  {
+    "id": "q08",
+    "enunciado": "De acuerdo con el artículo 109 del CNT, ¿qué infracción comete un peatón que no utiliza el puente peatonal cuando existe?",
+    "opciones": {
+      "A": "Infracción leve con multa de 1 SMLDV",
+      "B": "Infracción grave con multa de 2 SMLDV",
+      "C": "No constituye infracción",
+      "D": "Infracción gravísima con multa de 4 SMLDV"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "Respuesta incorrecta. El peatón tiene la obligación de usar los puentes peatonales disponibles.",
+    "argumentoLegal": "Artículo 109 del CNT: El peatón que no utilice el puente peatonal cuando exista será sancionado con multa de un (1) SMLDV.",
+    "categoria": "infracciones_peatonales",
+    "imagenUrl": "/images/q08.webp"
+  },
+  {
+    "id": "q09",
+    "enunciado": "Según el artículo 131 del CNT, ¿cuál es la sanción por no portar elSOAT?",
+    "opciones": {
+      "A": "Multa de 10 SMLDV e inmovilización del vehículo",
+      "B": "Multa de 5 SMLDV",
+      "C": "Multa de 30 SMLDV e inmovilización del vehículo",
+      "D": "Suspensión de la licencia"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "No es correcta. No portar el SOAT es una infracción gravísima con consecuencias severas.",
+    "argumentoLegal": "Artículo 131 del CNT: Conducir sin el seguro obligatorio (SOAT) se sanciona con multa de treinta (30) SMLDV e inmovilización del vehículo.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q09.webp"
+  },
+  {
+    "id": "q10",
+    "enunciado": "De acuerdo con el artículo 60 del CNT, ¿cuál es la sanción por exceder los límites de velocidad en más de 20 km/h?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 30 SMLDV"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Incorrecto. Exceder el límite de velocidad tiene sanciones progresivas según el exceso.",
+    "argumentoLegal": "Artículo 60 del CNT: Exceder los límites de velocidad en más de veinte (20) km/h se sanciona con multa de ocho (8) SMLDV.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q10.webp"
+  },
+  {
+    "id": "q11",
+    "enunciado": "Según el artículo 77 del CNT, ¿qué indica una señal preventiva de forma triangular con borde rojo?",
+    "opciones": {
+      "A": "Prohibición",
+      "B": "Advertencia de peligro",
+      "C": "Información general",
+      "D": "Obligación"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. Las señales triangulares tienen una función específica de advertencia.",
+    "argumentoLegal": "Artículo 77 del CNT: Las señales preventivas de forma triangular con borde rojo advierten al conductor sobre peligros en la vía.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q11.webp"
+  },
+  {
+    "id": "q12",
+    "enunciado": "De acuerdo con el artículo 106 del CNT, ¿cuál es la velocidad máxima permitida en carreteras nacionales para vehículos particulares?",
+    "opciones": {
+      "A": "60 km/h",
+      "B": "80 km/h",
+      "C": "100 km/h",
+      "D": "120 km/h"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "Incorrecto. La velocidad máxima en carreteras nacionales es superior a la urbana pero tiene un límite específico.",
+    "argumentoLegal": "Artículo 106 del CNT: La velocidad máxima permitida en carreteras nacionales para vehículos particulares es de cien (100) kilómetros por hora.",
+    "categoria": "velocidades_permitidas",
+    "imagenUrl": "/images/q12.webp"
+  },
+  {
+    "id": "q13",
+    "enunciado": "Según el artículo 112 del CNT, ¿cuál es la sanción por estacionar en lugar prohibido?",
+    "opciones": {
+      "A": "Multa de 2 SMLDV",
+      "B": "Multa de 4 SMLDV",
+      "C": "Multa de 8 SMLDV",
+      "D": "Multa de 15 SMLDV"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcta. Estacionar en sitio prohibido tiene una sanción específica.",
+    "argumentoLegal": "Artículo 112 del CNT: Estacionar en lugar prohibido se sanciona con multa de cuatro (4) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q13.webp"
+  },
+  {
+    "id": "q14",
+    "enunciado": "De acuerdo con el artículo 78 del CNT, ¿de qué color son las señales informativas de destino?",
+    "opciones": {
+      "A": "Azul con letras blancas",
+      "B": "Verde con letras blancas",
+      "C": "Amarillo con letras negras",
+      "D": "Rojo con letras blancas"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Respuesta incorrecta. Las señales informativas de destino tienen una combinación de colores específica.",
+    "argumentoLegal": "Artículo 78 del CNT: Las señales informativas de destino son de color verde con letras blancas.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q14.webp"
+  },
+  {
+    "id": "q15",
+    "enunciado": "Según el artículo 132 del CNT, ¿cuál es la sanción por adelantar en curva o pendiente?",
+    "opciones": {
+      "A": "Multa de 8 SMLDV",
+      "B": "Multa de 15 SMLDV",
+      "C": "Multa de 30 SMLDV",
+      "D": "Multa de 4 SMLDV"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. Adelantar en curva o pendiente es una infracción grave con una sanción elevada.",
+    "argumentoLegal": "Artículo 132 del CNT: Adelantar en curva o pendiente se sanciona con multa de quince (15) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q15.webp"
+  },
+  {
+    "id": "q16",
+    "enunciado": "De acuerdo con el artículo 107 del CNT, ¿cuál es la velocidad máxima para camiones en vías urbanas?",
+    "opciones": {
+      "A": "40 km/h",
+      "B": "50 km/h",
+      "C": "60 km/h",
+      "D": "70 km/h"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "Incorrecto. Los camiones tienen un límite de velocidad reducido en áreas urbanas.",
+    "argumentoLegal": "Artículo 107 del CNT: Los camiones no podrán exceder los cuarenta (40) kilómetros por hora en vías urbanas.",
+    "categoria": "velocidades_permitidas",
+    "imagenUrl": "/images/q16.webp"
+  },
+  {
+    "id": "q17",
+    "enunciado": "Según el artículo 113 del CNT, ¿qué sanción recibe un peatón que cruza la vía con la luz roja del semáforo?",
+    "opciones": {
+      "A": "Multa de 1 SMLDV",
+      "B": "Multa de 2 SMLDV",
+      "C": "Multa de 4 SMLDV",
+      "D": "Trabajo comunitario"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "No es correcta. Cruzar con luz roja como peatón tiene una sanción específica.",
+    "argumentoLegal": "Artículo 113 del CNT: El peatón que cruce la vía con la luz roja del semáforo será sancionado con multa de un (1) SMLDV.",
+    "categoria": "infracciones_peatonales",
+    "imagenUrl": "/images/q17.webp"
+  },
+  {
+    "id": "q18",
+    "enunciado": "De acuerdo con el artículo 133 del CNT, ¿cuál es la sanción por no detenerse ante un semáforo en rojo?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 30 SMLDV"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "Incorrecto. Pasarse el semáforo en rojo es una infracción grave con una sanción significativa.",
+    "argumentoLegal": "Artículo 133 del CNT: No detenerse ante la luz roja del semáforo se sanciona con multa de quince (15) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q18.webp"
+  },
+  {
+    "id": "q19",
+    "enunciado": "Según el artículo 79 del CNT, ¿qué indica una señal horizontal de línea amarilla continua en el borde de la vía?",
+    "opciones": {
+      "A": "Estacionamiento prohibido",
+      "B": "Adelantamiento prohibido",
+      "C": "Zona de carga y descarga",
+      "D": "Carril exclusivo para buses"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "No es correcto. Las marcas viales amarillas continuas tienen un significado específico.",
+    "argumentoLegal": "Artículo 79 del CNT: La línea amarilla continua en el borde de la vía indica prohibición de estacionar.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q19.webp"
+  },
+  {
+    "id": "q20",
+    "enunciado": "De acuerdo con el artículo 134 del CNT, ¿cuál es la sanción por conducir sin licencia de conducción?",
+    "opciones": {
+      "A": "Multa de 5 SMLDV e inmovilización del vehículo",
+      "B": "Multa de 15 SMLDV e inmovilización del vehículo",
+      "C": "Multa de 30 SMLDV e inmovilización del vehículo",
+      "D": "Suspensión de la licencia por 1 año"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "Incorrecto. Conducir sin licencia es una infracción gravísima con sanciones severas.",
+    "argumentoLegal": "Artículo 134 del CNT: Conducir sin licencia de conducción se sanciona con multa de treinta (30) SMLDV e inmovilización del vehículo.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q20.webp"
+  },
+  {
+    "id": "q21",
+    "enunciado": "Según el artículo 114 del CNT, ¿qué infracción comete un conductor que utiliza el teléfono celular mientras conduce?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 2 SMLDV"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. Usar el celular al conducir es una infracción grave.",
+    "argumentoLegal": "Artículo 114 del CNT: Conducir utilizando el teléfono celular se sanciona con multa de ocho (8) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q21.webp"
+  },
+  {
+    "id": "q22",
+    "enunciado": "De acuerdo con el artículo 80 del CNT, ¿qué indica una señal de tránsito con forma de rombo y fondo naranja?",
+    "opciones": {
+      "A": "Zona de construcción",
+      "B": "Zona escolar",
+      "C": "Zona de juegos",
+      "D": "Zona industrial"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "Respuesta incorrecta. Las señales con forma de rombo y fondo naranja tienen un propósito específico.",
+    "argumentoLegal": "Artículo 80 del CNT: Las señales de forma de rombo con fondo naranja indican zonas de construcción o mantenimiento de la vía.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q22.webp"
+  },
+  {
+    "id": "q23",
+    "enunciado": "Según el artículo 135 del CNT, ¿cuál es la sanción por participar en competencias ilegales en vía pública?",
+    "opciones": {
+      "A": "Multa de 15 SMLDV e inmovilización",
+      "B": "Multa de 30 SMLDV e inmovilización",
+      "C": "Multa de 8 SMLDV",
+      "D": "Suspensión de la licencia por 6 meses"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "No es correcto. Las competencias ilegales son una infracción gravísima con sanciones muy altas.",
+    "argumentoLegal": "Artículo 135 del CNT: Participar en competencias ilegales en vía pública se sanciona con multa de treinta (30) SMLDV e inmovilización del vehículo.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q23.webp"
+  },
+  {
+    "id": "q24",
+    "enunciado": "De acuerdo con el artículo 115 del CNT, ¿cuál es la sanción por no usar el cinturón de seguridad?",
+    "opciones": {
+      "A": "Multa de 2 SMLDV",
+      "B": "Multa de 4 SMLDV",
+      "C": "Multa de 8 SMLDV",
+      "D": "Multa de 15 SMLDV"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Incorrecto. No usar el cinturón de seguridad es una infracción con una sanción específica.",
+    "argumentoLegal": "Artículo 115 del CNT: No usar el cinturón de seguridad se sanciona con multa de cuatro (4) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q24.webp"
+  },
+  {
+    "id": "q25",
+    "enunciado": "Según el artículo 136 del CNT, ¿cuál es la sanción por exceder la capacidad de pasajeros de un vehículo?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 30 SMLDV"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "No es correcta. Exceder la capacidad de pasajeros es una infracción grave.",
+    "argumentoLegal": "Artículo 136 del CNT: Exceder la capacidad de pasajeros se sanciona con multa de quince (15) SMLDV.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q25.webp"
+  },
+  {
+    "id": "q26",
+    "enunciado": "De acuerdo con el artículo 81 del CNT, ¿qué indica una señal con fondo azul y un símbolo blanco de una bicicleta?",
+    "opciones": {
+      "A": "Prohibición para bicicletas",
+      "B": "Ciclorruta o carril para bicicletas",
+      "C": "Estacionamiento de bicicletas",
+      "D": "Advertencia de ciclistas en la vía"
+    },
+    "correctAnswer": "B",
+    "retroalimentacionIncorrecta": "Respuesta incorrecta. Las señales azules con símbolos blancos tienen un significado específico.",
+    "argumentoLegal": "Artículo 81 del CNT: Las señales con fondo azul y símbolo blanco de bicicleta indican ciclorruta o carril exclusivo para bicicletas.",
+    "categoria": "señales_de_transito",
+    "imagenUrl": "/images/q26.webp"
+  },
+  {
+    "id": "q27",
+    "enunciado": "Según el artículo 116 del CNT, ¿cuál es la sanción por no respetar el paso de un vehículo de emergencia?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 30 SMLDV"
+    },
+    "correctAnswer": "C",
+    "retroalimentacionIncorrecta": "No es correcto. No ceder el paso a vehículos de emergencia es una infracción grave.",
+    "argumentoLegal": "Artículo 116 del CNT: No respetar el paso de un vehículo de emergencia se sanciona con multa de quince (15) SMLDV.",
+    "categoria": "infracciones_conductores",
+    "imagenUrl": "/images/q27.webp"
+  },
+  {
+    "id": "q28",
+    "enunciado": "De acuerdo con el artículo 137 del CNT, ¿cuál es la sanción por conducir con licencia vencida?",
+    "opciones": {
+      "A": "Multa de 4 SMLDV",
+      "B": "Multa de 8 SMLDV",
+      "C": "Multa de 15 SMLDV",
+      "D": "Multa de 2 SMLDV"
+    },
+    "correctAnswer": "A",
+    "retroalimentacionIncorrecta": "Incorrecto. Conducir con licencia vencida tiene una sanción específica.",
+    "argumentoLegal": "Artículo 137 del CNT: Conducir con licencia de conducción vencida se sanciona con multa de cuatro (4) SMLDV.",
+    "categoria": "sanciones",
+    "imagenUrl": "/images/q28.webp"
+  }
+]
